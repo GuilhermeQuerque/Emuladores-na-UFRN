@@ -1,0 +1,13 @@
+[Desktop Entry]
+Version=1.0
+Terminal=true
+Type=Application
+Name=PCSX2
+StartupWMClass=pcsx2-qt
+GenericName=PlayStation 2 Emulator
+Comment=Sony PlayStation 2 emulator
+Exec=/home/guizo/.local/bin/iniciar-pcsx2.sh %f
+Icon=net.pcsx2.PCSX2
+Keywords=game;emulator;
+Categories=Game;Emulator;
+X-Flatpak=net.pcsx2.PCSX2
